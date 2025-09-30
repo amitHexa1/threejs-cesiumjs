@@ -10,6 +10,8 @@
       "forceConsistentCasingInFileNames": true,
       "outDir": "./dist",
       "baseUrl": "./",
+       "jsx": "react-jsx"
     },
     "include": ["src"]
 }
+
